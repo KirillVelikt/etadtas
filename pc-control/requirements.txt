@@ -1,0 +1,2 @@
+# The PC controller uses only Python 3.10+ standard-library modules.
+# tkinter must be included with your Python installation.
